@@ -13,8 +13,8 @@
   "iconLibrary": "lucide",
   "aliases": {
     "components": "@/components",
-    "utils": "@ratiomaster/ui/lib/utils",
-    "ui": "@ratiomaster/ui/components",
+    "utils": "@seedr/ui/lib/utils",
+    "ui": "@seedr/ui/components",
     "lib": "@/lib",
     "hooks": "@/hooks"
   },

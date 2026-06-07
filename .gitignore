@@ -40,6 +40,9 @@ lerna-debug.log*
 # Better-T-Stack
 .alchemy
 
+# oh-my-claudecode local agent state
+.omc
+
 # Testing
 coverage
 .nyc_output

@@ -1,4 +1,4 @@
-import { cn } from "@ratiomaster/ui/lib/utils";
+import { cn } from "@seedr/ui/lib/utils";
 import * as React from "react";
 
 function Label({ className, ...props }: React.ComponentProps<"label">) {

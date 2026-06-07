@@ -12,11 +12,11 @@
   },
   "iconLibrary": "lucide",
   "aliases": {
-    "components": "@ratiomaster/ui/components",
-    "utils": "@ratiomaster/ui/lib/utils",
-    "hooks": "@ratiomaster/ui/hooks",
-    "lib": "@ratiomaster/ui/lib",
-    "ui": "@ratiomaster/ui/components"
+    "components": "@seedr/ui/components",
+    "utils": "@seedr/ui/lib/utils",
+    "hooks": "@seedr/ui/hooks",
+    "lib": "@seedr/ui/lib",
+    "ui": "@seedr/ui/components"
   },
   "menuColor": "default",
   "menuAccent": "subtle",

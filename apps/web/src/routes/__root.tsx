@@ -1,5 +1,9 @@
-import { Toaster } from "@ratiomaster/ui/components/sonner";
-import { HeadContent, Outlet, createRootRouteWithContext } from "@tanstack/react-router";
+import { Toaster } from "@seedr/ui/components/sonner";
+import {
+  HeadContent,
+  Outlet,
+  createRootRouteWithContext,
+} from "@tanstack/react-router";
 import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
 
 import Header from "@/components/header";
@@ -14,11 +18,11 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
   head: () => ({
     meta: [
       {
-        title: "ratiomaster",
+        title: "Seedr",
       },
       {
         name: "description",
-        content: "ratiomaster is a web application",
+        content: "Seedr — tracker-only BitTorrent ratio simulator",
       },
     ],
     links: [

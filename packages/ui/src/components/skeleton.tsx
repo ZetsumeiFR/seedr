@@ -1,4 +1,4 @@
-import { cn } from "@ratiomaster/ui/lib/utils";
+import { cn } from "@seedr/ui/lib/utils";
 
 function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
   return (

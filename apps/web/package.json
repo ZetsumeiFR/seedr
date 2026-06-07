@@ -15,10 +15,11 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
-    "@ratiomaster/env": "workspace:*",
-    "@ratiomaster/ui": "workspace:*",
+    "@seedr/env": "workspace:*",
+    "@seedr/ui": "workspace:*",
     "@tailwindcss/vite": "^4.2.2",
     "@tanstack/react-router": "^1.168.22",
+    "@tauri-apps/api": "^2.11.0",
     "dotenv": "catalog:",
     "lucide-react": "^1.8.0",
     "next-themes": "catalog:",
@@ -28,7 +29,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@ratiomaster/config": "workspace:*",
+    "@seedr/config": "workspace:*",
     "@tanstack/react-router-devtools": "^1.166.13",
     "@tanstack/router-plugin": "^1.167.22",
     "@tauri-apps/cli": "^2.4.0",

@@ -1,5 +1,5 @@
 {
-  "name": "ratiomaster",
+  "name": "seedr",
   "private": true,
   "workspaces": {
     "packages": [
@@ -25,12 +25,12 @@
     "dev:web": "turbo -F web dev"
   },
   "dependencies": {
-    "@ratiomaster/env": "workspace:*",
+    "@seedr/env": "workspace:*",
     "dotenv": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@ratiomaster/config": "workspace:*",
+    "@seedr/config": "workspace:*",
     "turbo": "^2.8.12",
     "typescript": "catalog:"
   },
